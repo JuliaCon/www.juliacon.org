@@ -7,7 +7,7 @@ top_logo_link = "/local/tokyo2026"
 
 # Venue
 
-JuliaCon Local Tokyo 2026 will take place on **December 4-5, 2026** at the [Kashiwa Campus of the University of Tokyo](https://www.u-tokyo.ac.jp/en/about/campus-kashiwa.html).
+JuliaCon Local Tokyo 2026 will take place on **December 4-5, 2026** at the [Kashiwa Campus of the University of Tokyo](https://www.kashiwa.u-tokyo.ac.jp/about_kashiwa_campus/).
 
 Kashiwa is the University of Tokyo's newest of the three main campuses, and hosts its graduate schools and research institutes in frontier sciences, cosmic ray research, solid state physics and atmospheric and ocean research.
 
