@@ -164,10 +164,30 @@ For questions about JuliaCon Local Tokyo 2026, please contact [juliacon-tokyo@go
 ~~~
 <div style="height:30px;display:block;"></div>
 <div class="container-fluid">
+  <section id="sponsors" class="container sponsors text-center" aria-labelledby="sponsors-heading" style="scroll-margin-top: 4.5rem">
+    <h1 id="sponsors-heading">Sponsors</h1>
+    <p>We thank our sponsors for the coffee we share between sessions and the tools we use to organize the conference program.</p>
+~~~
+
+\begin{centered}{title="Coffee Sponsors"}
+  ~~~
+  <a class="m-4" href="https://www.kurusugawa.jp/"><img src="/assets/local/tokyo2026/img/sponsors/kurusugawa.png" width="250" height="169" style="object-fit: contain" alt="Kurusugawa Computer Inc."></a>
+  <a style="margin: 24px" href="https://xica.net/"><img src="/assets/local/tokyo2026/img/sponsors/xica.png" width="204" height="138" style="object-fit: contain" alt="XICA CO., LTD."></a>
+  ~~~
+\end{centered}
+
+\begin{centered}{title="Tooling Sponsors"}
+  ~~~
+  <a class="m-4" href="https://pretalx.com/"><img src="/assets/local/tokyo2026/img/sponsors/pretalx.svg" width="118" alt="pretalx"></a>
+  ~~~
+\end{centered}
+
+~~~
+  </section>
   <div class="container sponsors">
     <h1 id="acknowledgements" class="text-center">Acknowledgements</h1>
     <p style="margin-bottom:3ex;">
-    This conference is co-sponsored by the <a href="https://compphysschool.github.io/2027/en/">Computational Physics Spring School</a> (計算物理春の学校) and supported by JSPS KAKENHI Grant Numbers JP22H05111 and JP22H05112.</p>
+    This conference is supported by JSPS KAKENHI Grant Numbers JP22H05111 and JP22H05112. We are also grateful to all 71 supporters of <a href="https://academist-cf.com/projects/394/">Shuhei Ohno and Martin Mikkelsen's 5th academist Prize crowdfunding project</a> for its contribution to this conference.</p>
   </div>
 </div>
 <div style="height:20px;display:block;"></div>
