@@ -173,6 +173,7 @@ For questions about JuliaCon Local Tokyo 2026, please contact [juliacon-tokyo@go
   ~~~
   <a class="m-4" href="https://www.kurusugawa.jp/"><img src="/assets/local/tokyo2026/img/sponsors/kurusugawa.png" width="250" height="169" style="object-fit: contain" alt="Kurusugawa Computer Inc."></a>
   <a style="margin: 24px" href="https://xica.net/"><img src="/assets/local/tokyo2026/img/sponsors/xica.png" width="204" height="138" style="object-fit: contain" alt="XICA CO., LTD."></a>
+  <a class="m-4 p-2 bg-black" href="https://chooning.app/about"><img src="/assets/local/tokyo2026/img/sponsors/chooning.svg" alt="Chooning"></a>
   ~~~
 \end{centered}
 
