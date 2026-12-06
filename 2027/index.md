@@ -17,9 +17,9 @@ top_title_heading = "../assets/2027/tallinn.png 2800w"
 The [call for minisymposia](minisymposia_cfp) is live! Deadline: **15 January 2027, 23:59 (Tallinn time), no extension**. Submit your proposal [here](https://pretalx.com/juliacon-2027/cfp)!
 \end{box}
 
-\begin{box}{title="JuliaCon Local Tokyo 2026", color="dark-green"}
+<!-- \begin{box}{title="JuliaCon Local Tokyo 2026", color="dark-green"}
 Can't wait for JuliaCon Global 2027? Check out [JuliaCon Local Tokyo 2026](/local/tokyo2026/)!
-\end{box}
+\end{box} -->
 
 
 \begin{box}{title="Rewatch the Livestreams", color="purple"}

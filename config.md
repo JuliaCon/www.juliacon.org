@@ -255,7 +255,7 @@ configuration = Dict(
         "global" => true,
         "year" => 2027,
         "location" => "Tallinn, Germany",
-        "alert" => """Check out <a href="/local/tokyo2026/">JuliaCon Local Tokyo 2026</a>!""",
+        "alert" => """<a href="/2027/minisymposia_cfp/">Call for minisymposia</a> is now open! Submit your proposal by Jan 15, 2027.""",
         "site_name" => "JuliaCon Global 2027",
         "site_descr" => "JuliaCon Global 2027, Tallinn",
         "site_url" => "https://juliacon.org/2027/",
