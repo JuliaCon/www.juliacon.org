@@ -1,4 +1,0 @@
-Sitemap: https://juliacon.org/previews/PR781/sitemap.xml
-
-User-agent: *
-Disallow:
