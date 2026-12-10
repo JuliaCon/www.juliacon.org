@@ -35,6 +35,37 @@ Missed a talk? Rewatch the JuliaCon 2026 livestreams on [the Julia Language's Yo
 </div>
 ~~~
 
+
+
+\begin{rowheader}{title="Keynote Speakers", color=""}\end{rowheader}
+\\
+
+@@row,row-section
+\keynote{name="Reinhard J. Maurer", affil="Alexander-von-Humboldt Professor of Theoretical Chemistry, University of Göttingen; Professor of Computational Materials Discovery, University of Vienna; Max Planck Fellow, Max Planck Institute for Multidisciplinary Sciences", link="https://maurergroup.github.io/", img="/assets/2027/img/keynotes/reinhard.jpg", title=""}
+
+\keynote{name="Miles Cranmer", affil="Assistant Professor in Data Intensive Science, Department of Applied Mathematics & Theoretical Physics (DAMTP) and Institute of Astronomy (IoA), University of Cambridge", link="https://astroautomata.com/", img="/assets/2027/img/keynotes/miles.jpeg", title=""}
+
+\keynote{name="Jeff Hammond", affil="Distinguished Engineer at NVIDIA", link="https://jeffhammond.github.io/", img="/assets/2027/img/keynotes/jeff.jpg", title=""}
+
+\keynote{name="Rabab Alomairy", affil="Ibn Rushd Assistant Professor in Computer Science,
+King Abdullah University of Science and Technology", link="https://cemse.kaust.edu.sa/profiles/rabab-alomairy", img="/assets/2027/img/keynotes/rabab.jpg", title=""}
+
+<!-- \keynote{name="Julia Core Developers", affil="", link="https://julialang.org/", img="/assets/2026/img/keynotes/teamjuliacon_logo.png", title="State of Julia 2026"} -->
+@@
+\\
+<!-- @@row,row-section,justify-content-md-center
+  @@col-12,col-md-6,text-center
+    ~~~
+    <h2 class="btn" style="width: 100%; border-color: #9d253d;">
+      <a style="font-size: x-large; color: #9d253d; text-decoration: none;" href="/2026/keynotes">Read the full description of the Keynotes!</a>
+    </h2>
+    ~~~
+  @@
+@@
+\\ -->
+
+
+
 \begin{rowheader}{title="Venue", color=""}\end{rowheader}
 @@row,row-section
 @@col-12 

@@ -51,6 +51,7 @@ end
 end
 
 @lx function keynote(; link="", img="", name="", affil="", title="")
+  affil_html = isempty(affil) ? "" : """<div class="text-muted" style="font-size: 0.9em; margin-bottom: 0.4em;"><em>$affil</em></div>"""
   return html("""
       <div class="col-12 col-md-4 align-self-start text-center">
         <div class="row">
@@ -59,6 +60,7 @@ end
           </div>
           <div class="col-7 text-left">
             <h5><a href="$link">$name</a></h5>
+            $affil_html
             <span>$title</span>
           </div>
         </div>
