@@ -48,7 +48,7 @@ Missed a talk? Rewatch the JuliaCon 2026 livestreams on [the Julia Language's Yo
 \keynote{name="Jeff Hammond", affil="Distinguished Engineer at NVIDIA", link="https://jeffhammond.github.io/", img="/assets/2027/img/keynotes/jeff.jpg", title=""}
 
 \keynote{name="Rabab Alomairy", affil="Ibn Rushd Assistant Professor in Computer Science,
-King Abdullah University of Science and Technology", link="https://cemse.kaust.edu.sa/profiles/rabab-alomairy", img="/assets/2027/img/keynotes/rabab.jpg", title=""}
+King Abdullah University of Science and Technology (KAUST); Research Affiliate, Massachusetts Institute of Technology (MIT)", link="https://cemse.kaust.edu.sa/profiles/rabab-alomairy", img="/assets/2027/img/keynotes/rabab.png", title=""}
 
 <!-- \keynote{name="Julia Core Developers", affil="", link="https://julialang.org/", img="/assets/2026/img/keynotes/teamjuliacon_logo.png", title="State of Julia 2026"} -->
 @@
